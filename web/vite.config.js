@@ -17,7 +17,7 @@ const withoutBrowserHeaders = (proxy) =>
 
 /** The made-up shops and ads in ios/demo, at /demo/, so the phone can open them as on the iPhone. */
 function demoSites() {
-  const root = path.resolve(here, '../ios/demo');
+  const root = path.resolve(here, '../demo');
   const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.svg': 'image/svg+xml' };
   return {
     name: 'demo-sites',
@@ -41,7 +41,7 @@ function copyDemoSites() {
     name: 'copy-demo-sites',
     apply: 'build',
     configResolved(config) { outDir = path.resolve(config.root, config.build.outDir); },
-    closeBundle() { fs.cpSync(path.resolve(here, '../ios/demo'), path.join(outDir, 'demo'), { recursive: true }); },
+    closeBundle() { fs.cpSync(path.resolve(here, '../demo'), path.join(outDir, 'demo'), { recursive: true }); },
   };
 }
 
@@ -50,7 +50,7 @@ export default defineConfig({
   base: process.env.BASE_PATH ?? '/',
   plugins: [react(), demoSites(), copyDemoSites()],
   // The same open data the iPhone app bundles, served from where the app keeps it.
-  publicDir: '../ios/FarmacoSicuro/Content/Data',
+  publicDir: '../data',
   build: {
     rollupOptions: {
       input: { app: path.resolve(here, 'index.html'), story: path.resolve(here, 'story/index.html') },

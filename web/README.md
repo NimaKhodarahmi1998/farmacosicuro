@@ -19,7 +19,7 @@ npm run dev
 
 Always light. The sample medicine's step is in Details → ⋯, the illness in Details → Edit, and Browse Safely on the Protection tab, as in the iPhone app.
 
-- **Same data as the app**: the dev server serves `ios/FarmacoSicuro/Content/Data/`, so both read one copy
+- **Same data as the app**: the dev server serves `data/`, so both read one copy
 - **Same registries**: CTIS and ClinicalTrials.gov through the dev server's proxy, with the illness's English name only
-- **Made-up sites**: the dev server serves `ios/demo`, so Browse Safely and the story open the same pages as the iPhone
+- **Made-up sites**: the dev server serves `demo/`, so Browse Safely and the story open the same pages as the iPhone
 - **Simulated**: the protection can't read a screen on the web, so Turn On plays its states and Browse Safely judges the made-up sites; the assistant shows the knowledge base's notes as written, as on an iPhone without the on-device model
