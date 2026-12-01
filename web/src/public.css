@@ -13,3 +13,9 @@
 }
 
 .public-brand { display: none; }
+/* the language switch */
+.lingua { display: inline-flex; padding: 3px; border-radius: 999px; background: rgba(255, 255, 255, 0.85); box-shadow: 0 0 0 0.5px rgba(60, 60, 67, 0.2), 0 4px 14px rgba(0, 0, 0, 0.06);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+.lingua button { border: 0; background: none; font: 600 13px -apple-system, BlinkMacSystemFont, sans-serif; color: #3c3c43; padding: 6px 11px; border-radius: 999px; cursor: pointer; min-height: 30px; }
+.lingua button.on { background: #0088ff; color: #fff; }
+.lingua.fluttuante { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 12px; z-index: 200; }

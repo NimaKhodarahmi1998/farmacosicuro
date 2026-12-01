@@ -7,6 +7,7 @@ import { ProfileSheet, WelcomeSheet } from '../app/Sheets.jsx';
 import { useAssistant, useProtection, useTrials } from '../app/state.js';
 import { TrialsView } from '../app/Trials.jsx';
 import { HalfShield } from '../app/ui.jsx';
+import { LinguaSwitch } from '../LinguaSwitch.jsx';
 import '../app/theme.css';
 import { careAdvice, loadJSON, normalize } from '../logic/content.js';
 import { journeyFacts, stages, stopStatus, stopNamed, stops } from '../logic/journey.js';
@@ -75,6 +76,7 @@ function Sito({ content, sim }) {
             </button>
           ))}
         </nav>
+        <LinguaSwitch />
         <button className="sito-illness" onClick={() => setProfileShown(true)}>
           {profile.illness ? <>Illness: <b>{profile.illness}</b></> : 'Add your illness'}
         </button>

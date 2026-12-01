@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import FarmacoApp from './app/FarmacoApp.jsx';
 import { Device } from './sim/Device.jsx';
 import SitoDesktop from './site/SitoDesktop.jsx';
+import { LinguaSwitch } from './LinguaSwitch.jsx';
 
 const emptyProfile = { illness: null, english: null, region: null, distance: 'within300km' };
 
@@ -82,6 +83,7 @@ export default function App() {
     return (
       <div className="public" style={{ '--safe-top': 'max(12px, env(safe-area-inset-top))', '--safe-bottom': 'max(10px, env(safe-area-inset-bottom))' }}>
         <div className="public-screen">
+          <LinguaSwitch className="fluttuante" />
           <FarmacoApp sim={sim} />
         </div>
       </div>
